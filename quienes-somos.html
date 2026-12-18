@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quiénes somos — House of Ducks</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="ventana">
+        <div class="barra-ventana">
+            <span class="punto"></span>
+            <span class="punto"></span>
+            <span class="punto"></span>
+            <span class="nombre-archivo"></span>
+        </div>
+        <h1 class="titulo">🦆 House of Ducks</h1>
+        <p class="subtitulo">Quiénes están detrás de este rinconcito acogedor</p>
+    </header>
+
+    <br>
+
+    <nav class="menu-lateral" aria-label="Secciones de la casa">
+        <a href="index.html" class="tecla">Inicio</a>
+        <a href="historia.html" class="tecla">Historia</a>
+        <a href="razas.html" class="tecla">Razas</a>
+        <a href="patos-famosos.html" class="tecla">Patos famosos</a>
+        <a href="quienes-somos.html" class="tecla activa">Quiénes somos</a>
+    </nav>
+
+    <main class="contenido">
+        <section class="tarjeta">
+            <h2>Nuestra filosofía</h2>
+            <p>
+                <strong>House of Ducks</strong> nació como un espacio cálido y cercano para compartir
+                curiosidades, historia y datos útiles sobre los patos sin prisas ni tecnicismos
+                pesados.
+            </p>
+            <p>
+                Promovemos el respeto por los animales, la observación tranquila y la información
+                responsable para quienes desean aprender más sobre su cuidado.
+            </p>
+        </section>
+
+        <section class="tarjeta">
+            <h2>🦆 ¡Únete a la casa!</h2>
+            <p>
+                ¿Quieres formar parte de nuestra comunidad patuna y recibir curiosidades de vez en cuando?
+                Rellena esta pequeña ficha:
+            </p>
+
+            <form class="formulario-casa" action="servicio.php" method="post">
+                <div class="campo">
+                    <label for="nombre">Tu nombre o apodo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Patito curioso" required>
+                </div>
+
+                <div class="campo">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required>
+                </div>
+
+                <div class="campo">
+                    <label for="pato-favorito">Tu pato favorito</label>
+                    <select id="pato-favorito" name="pato-favorito">
+                        <option value="pekines">Pekinés</option>
+                        <option value="corredor">Corredor indio</option>
+                        <option value="cayuga">Cayuga</option>
+                        <option value="call">Call Duck</option>
+                        <option value="mandarin">Mandarín</option>
+                        <option value="rouen">Rouen</option>
+                        <option value="muscovy">Muscovy (Mudo)</option>
+                        <option value="sueco-azul">Sueco Azul</option>
+                        <option value="todos">¡Todos me encantan!</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="mensaje">Cuéntanos algo (opcional)</label>
+                    <textarea id="mensaje" name="mensaje" rows="3" placeholder="¿Tienes patos o alguno favorito de la infancia?"></textarea>
+                </div>
+
+                <button type="submit" class="tecla boton-enviar">Entrar a la casa</button>
+            </form>
+        </section>
+
+        <section class="tarjeta nota">
+            <h2>Puertas abiertas</h2>
+            <p>
+                Si tienes cualquier duda o quieres compartir tu amor por los patos, ¡esta es tu casa!
+            </p>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <p>Hecho con cariño desde casa · House of Ducks 2026</p>
+    </footer>
+
+</body>
+</html>
